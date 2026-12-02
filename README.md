@@ -38,10 +38,10 @@ ft_printf.c ft_printf_utils.c
 
 | File | Purpose |
 |------|---------|
-| `ft_printf.h` | Prototypes, includes and constants (`VALID_FORMAT`, `HEX_LOW`, `HEX_UP`) |
-| `ft_printf.c` | Entry point `ft_printf`, the format parser and the `%c` / `%s` helpers |
-| `ft_printf_utils.c` | Number printers: `print_nbr`, `print_unsigned`, `print_hex`, `print_ptr` |
-| `main.c` | Test program comparing `ft_printf` against the original `printf` |
+| [`ft_printf.h`](ft_printf.h) | Prototypes, includes and constants (`VALID_FORMAT`, `HEX_LOW`, `HEX_UP`) |
+| [`ft_printf.c`](ft_printf.c) | Entry point `ft_printf`, the format parser and the `%c` / `%s` helpers |
+| [`ft_printf_utils.c`](ft_printf_utils.c) | Number printers: `print_nbr`, `print_unsigned`, `print_hex`, `print_ptr` |
+| [`main.c`](#testing) | Test program comparing `ft_printf` against the original `printf` |
 
 ## Algorithm / Architecture: explanation and justification
 
